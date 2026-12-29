@@ -323,9 +323,11 @@
     },
     'Visit pio-logistics.vn': { vi: 'Truy cập pio-logistics.vn', zh: '访问 pio-logistics.vn' },
     'Managing Director': { vi: 'Giám đốc điều hành', zh: '总经理' },
-    'Oversea Manager': { vi: 'Trưởng phòng hải ngoại', zh: '海外经理' },
+    'International Business Manager': { vi: 'Trưởng phòng Kinh doanh quốc tế', zh: '国际业务经理' },
+    'Oversea Manager': { vi: 'Trưởng phòng Kinh doanh quốc tế', zh: '国际业务经理' },
     'Logistics Department': { vi: 'Phòng Logistics', zh: '物流部' },
-    'Oversea Department': { vi: 'Phòng hải ngoại', zh: '海外部' },
+    'International Business Department': { vi: 'Phòng Kinh doanh quốc tế', zh: '国际业务部' },
+    'Oversea Department': { vi: 'Phòng Kinh doanh quốc tế', zh: '国际业务部' },
 
     // ---- Map place names: VI gets diacritics; ZH keeps the Latin name used
     //      on bookings and adds the Chinese facility type. ------------------
